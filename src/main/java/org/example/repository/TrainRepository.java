@@ -1,4 +1,10 @@
 package org.example.repository;
 
-public class TrainRepository {
+import org.example.model.Train;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+@Repository
+public interface TrainRepository extends JpaRepository<Train, Long> {
+
 }
